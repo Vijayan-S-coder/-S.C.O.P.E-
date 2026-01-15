@@ -1,0 +1,15 @@
+# S.C.O.P.E - Smart Crowd Observation & Protection Engine
+# Install with: pip install -r requirements.txt
+
+# Core AI Framework
+ultralytics>=8.0.0      # YOLOv8 with pose estimation
+
+# Computer Vision
+opencv-python>=4.8.0    # Video processing and display
+cvzone>=1.6.1           # CV helper utilities
+
+# Numerical Computing
+numpy>=1.24.0           # Array operations
+
+# Tracking Dependencies
+lapx>=0.5.2             # Linear Assignment Problem solver for BotSORT
